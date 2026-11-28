@@ -140,7 +140,7 @@ def appodeal
     pod 'BidonAdapterUnityAds', '4.17.0.0'
     pod 'BidonAdapterVungle', '7.7.3.0'
     pod 'BidonAdapterYandex', '7.18.4.0'
-    pod 'BidonAdapterZmaticoo', '2.2.0.0'
+    pod 'BidonAdapterZmaticoo', '2.3.3.0'
     # Appodeal
     pod 'AppodealAdjustAdapter', '5.7.0.3'
     pod 'AppodealAmazonAdapter', '5.5.0.1'
@@ -188,7 +188,6 @@ def appodeal
     pod 'AppLovinMediationVungleAdapter', '7.7.3.0'
     pod 'AppLovinMediationYandexAdapter', '7.18.4.0'
     pod 'TaurusxAdsSDK/AppLovinAdapter', '1.9.2'
-    pod 'zMaticooMAXAdapter', '2.2.0'
 end
 
 target 'Sample' do
